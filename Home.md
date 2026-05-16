@@ -17,4 +17,5 @@ The biggest feature of YoChat is of course chat formatting, but there's also a l
 and a lot more!
 
 **YoChat is made to evolve**
+
 The project is frequently getting updated and bug-fixed. If you have something to say about the project, an idea or something else, please do tell!
