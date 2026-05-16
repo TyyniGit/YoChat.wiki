@@ -30,17 +30,16 @@ Loads the changes made in the files.
 Shows these commands.
 
 ## /yochat channels
-This subcommand branches to a variety of Sub-subcommands.
+This subcommand branches to a variety of Sub-subcommands. In most of these commands, the third arg is a channel.
 
-- ### /yochat channels create
-Creates a new chat channel from the given arguments.
-- ### /yochat channels delete
-- ### /yochat channels edit
-- ### /yochat channels info
-- ### /yochat channels join
-- ### /yochat channels leave
-- ### /yochat channels list
-- ### /yochat channels members
+- **/yochat channels create** - Creates a new chat channel from the given arguments.
+- **/yochat channels delete** - Deletes the given channel
+- **/yochat channels edit** - Channel editing command
+- **/yochat channels info** - Shows info of the given channel
+- **/yochat channels join** - Joins the given channel
+- **/yochat channels leave** - Leaves the channel you are in
+- **/yochat channels list** - Shows a list of all the channels
+- **/yochat channels members** - Channel's members management command
 
 ## /yochat mute
 ## /yochat unmute
