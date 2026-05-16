@@ -10,7 +10,7 @@ This plugin is installed on a server the same way as any other plugin, but if yo
 
 3. Install [LuckPerms](https://luckperms.net/) or [Vault](https://www.spigotmc.org/resources/vault.34315/). The plugin is dependent on one of them. It means that YoChat won't start unless one of them is present.
 
-4. Start the server to generate the YoChat folder. YoChat's main configuration file is ```config.yml``` and the only one you'll be needing in basic use.
+4. Restart the server to generate the YoChat folder. YoChat's main configuration file is ```config.yml``` and the only one you'll be needing in basic use.
 
 5. Edit the ```config.yml``` for your liking. The plugin should work right away when you start the server, but you won't get the full experience without doing a little work.
 
@@ -42,6 +42,22 @@ This subcommand branches to a variety of Sub-subcommands. In most of these comma
 - **/yochat channels members** - Channel's members management command
 
 ## /yochat mute
+With this command, you can chat mute a player. You can define whether it should be a temp (temporary) or a perm (permanent) mute. In both mute types, you can optionally add a reason for the mute.
+
+This command can log actions in Discord via a [webhook](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks). You can define the webhook url in the ```config.yml```.
+
+Works even if the specific player is not online.
+
 ## /yochat unmute
+This command chat unmutes a player. You can define the unmute reason after the player. It would have been possible to make /yochat mute and /yochat unmute a same command, but they're not :(). 
+
+This command can also log actions in Discord via a [webhook](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks). You can define the webhook url in the ```config.yml```.
+
+Works even if the specific player is not online.
+
 ## /yochat player
+Command to edit or see players' prefixes and suffixes.
+
+Works even if the specific player is not online.
 ## /yochat debug
+A command mostly only for developers. With it you can test different things in YoChat. As of right now, you can only see the message pipeline.
