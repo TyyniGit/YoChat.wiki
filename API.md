@@ -882,38 +882,43 @@ public class WordFilterStep implements ChatPipelineStep {
 ### Example 3: Muting a Player with Reason
 
 ```java
+package me.tyyni.yoChatHookExampleProject;
+
 import me.tyyni.yoChat.yoChatAPI.YoChatAPI;
 import me.tyyni.yoChat.yoChatPlugin.objects.MutedPlayer;
 import org.bukkit.entity.Player;
+
 import java.util.UUID;
 
 public class MuteCommand {
-    
     public void mutePlayerTemporarily(Player target, long durationMillis, String reason) {
         UUID uuid = target.getUniqueId();
-        MutedPlayer mute = new MutedPlayer(uuid.toString());
-        
-        // Set expiration time
-        long expiresAt = System.currentTimeMillis() + durationMillis;
-        mute.setMuteEndsAt(expiresAt);
-        
-        // Set reason if the MutedPlayer supports it
-        mute.setReason(reason);
-        
+
+        MutedPlayer mute = new MutedPlayer(uuid,
+                durationMillis,
+                System.currentTimeMillis(),
+                reason,
+                "Console"
+        );
+
         YoChatAPI.addMutedPlayer(mute);
-        target.sendMessage("You have been muted for: " + reason);
+        target.sendMessage("You have been muted for: " + reason + " for " + (durationMillis / 1000) + " seconds.");
     }
-    
+
     public void permanentlyMute(Player target, String reason) {
         UUID uuid = target.getUniqueId();
-        MutedPlayer mute = new MutedPlayer(uuid.toString());
-        
-        // Don't set expiration time for permanent mute
-        mute.setReason(reason);
-        
+        MutedPlayer mute = new MutedPlayer(uuid,
+                -1, // Use -1 or any negative value to indicate a permanent mute
+                System.currentTimeMillis(),
+                reason,
+                "Console"
+        );
+
         YoChatAPI.addMutedPlayer(mute);
+        target.sendMessage("You have been permanently muted for: " + reason);
     }
 }
+
 ```
 
 ### Example 4: Setting Custom Prefix Based on Permission
