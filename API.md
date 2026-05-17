@@ -41,7 +41,7 @@ Then add the YoChat dependency:
 <dependency>
     <groupId>me.tyyni</groupId>
     <artifactId>YoChat</artifactId>
-    <version>1.2.1</version>
+    <version>1.2.2</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -60,7 +60,7 @@ And the dependency:
 
 ```gradle
 dependencies {
-    compileOnly 'me.tyyni:YoChat:1.2.1'
+    compileOnly 'me.tyyni:YoChat:1.2.2'
 }
 ```
 
