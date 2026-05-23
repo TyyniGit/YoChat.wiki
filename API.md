@@ -60,7 +60,7 @@ And the dependency:
 
 ```gradle
 dependencies {
-    compileOnly 'com.github.TyyniGit:YoChat:Tag'
+    compileOnly 'com.github.TyyniGit:YoChat:v1.2.2'
 }
 ```
 
