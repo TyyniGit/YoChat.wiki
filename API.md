@@ -39,9 +39,9 @@ Then add the YoChat dependency:
 
 ```xml
 <dependency>
-    <groupId>me.tyyni</groupId>
+    <groupId>com.github.TyyniGit</groupId>
     <artifactId>YoChat</artifactId>
-    <version>1.2.2</version>
+    <version>v1.2.2</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -60,7 +60,7 @@ And the dependency:
 
 ```gradle
 dependencies {
-    compileOnly 'me.tyyni:YoChat:1.2.2'
+    compileOnly 'com.github.TyyniGit:YoChat:Tag'
 }
 ```
 
