@@ -1,4 +1,5 @@
-**This page goes over on how to use this plugin on a server.**
+# General
+This page goes over on how to use this plugin on a server.
 
 ```enforce-secure-profile``` is recommended to be set to false in ```server.properties``` when using YoChat or any other chat formatting plugin. It doesn't make the server unsafe, but it stops the server from shouting about useless stuff.
 ```yaml
