@@ -4,6 +4,12 @@ Yes! This free plugin also has a comprehensive API! Here you'll learn how to int
 
 The API is powerful but straightforward. You'll need basic Java and Minecraft plugin knowledge to use it effectively.
 
+Note that plugins using the YoChat API should not use it immediately in ```onEnable()``` if they do not load after the worlds.
+To achieve loading after worlds, put this in your ```plugin.yml```:
+```yaml
+load: POSTWORLD
+```
+
 ---
 
 ## Table of Contents
