@@ -6,7 +6,7 @@ Hi! Hope this wiki helps with the use of YoChat. I'll try my best to document ev
 
 Great that you're curious! YoChat is a free modern chat framework plugin for Minecraft servers. It's mission is to make the Minecraft chat experience smooth, easy and fun. It's mainly built on [MiniMessage](https://docs.papermc.io/adventure/minimessage/), but the classic ```&``` tags are not forgotten here either. 
 
-The biggest feature of YoChat is of course chat formatting, but there's also a lot more! There's:
+The biggest feature of YoChat is of course chat formatting, but there's also:
 - mentions,
 - chat channels,
 - player-specific prefixes and suffixes,
